@@ -1,0 +1,7 @@
+interface:
+  display_name: "Conversation Risk Confirmation"
+  short_description: "Stop risky work and ask before continuing"
+  default_prompt: "Use $conversation-risk-confirmation to monitor long-running project work, checkpoint evidence, and ask before continuing risky operations."
+
+policy:
+  allow_implicit_invocation: true
